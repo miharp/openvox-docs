@@ -288,7 +288,7 @@ bolt plan run myproject::update_packages \
 
 1. **Start small**: Test orchestration commands on one node before running against the fleet
 2. **Use `--noop` and `--concurrency`**: Always dry-run first, and limit concurrency to avoid overwhelming your infrastructure
-3. **Pin module versions**: In your `Puppetfile`, always pin to specific versions or tags
+3. **Pin module versions**: Give the modules in your `Puppetfile` an exact version, a tag, or a commit. See [Pin your modules](control_repo_maintenance.html#pin-your-modules)
 4. **Use Bolt for ad-hoc work, Puppet for convergence**: They complement each other
 5. **Version your plans and tasks**: Treat them like code — they ARE code
 6. **Log everything**: r10k deployments, Bolt runs, and plan outputs should all be logged

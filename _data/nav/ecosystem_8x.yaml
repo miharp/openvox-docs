@@ -17,6 +17,8 @@
     link: "getting_started/agent-server.html"
   - text: Deploying Code
     link: "getting_started/code_deployment.html"
+  - text: Maintaining a Control Repo
+    link: "getting_started/control_repo_maintenance.html"
   - text: Architecture and Concepts
     link: "getting_started/architecture.html"
   - text: Puppet Language intro

@@ -415,5 +415,6 @@ On GitHub, a classic token needs the `write:repo_hook` scope (or `repo`), and a 
 
 ## Next Steps
 
+* Keep the `Puppetfile` pinned, checked, and current by [maintaining your control repository](control_repo_maintenance.html).
 * Dive a little deeper into how the whole [OpenVox infrastructure is architected](architecture.html).
 * See how to [orchestrate](orchestration.html) one-off tasks.
